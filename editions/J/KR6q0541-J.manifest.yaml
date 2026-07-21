@@ -19,13 +19,13 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0541_000-J.yaml, hash: 'sha256:c57a18c6f187b7fa497f20855faedfbcd5a95bf280dffba34a896024e9fde0f0'}
+  - {seq: 0, filename: KR6q0541_000-J.yaml, hash: 'sha256:0456ef3619556873efd6a044ffa6ea9fb24a8c4f50aeaaafbf24f445e1a6a880'}
   - {seq: 1, filename: KR6q0541_001-J.yaml, hash: 'sha256:851a097567a475091a85b81309c92bb3e2d6eb8ef6202e9d758d95c947e83c72'}
   - {seq: 2, filename: KR6q0541_002-J.yaml, hash: 'sha256:93663d6b83b674898a5536bbb10a70c624cd121dae33f5bef0c82a9ff0dd2045'}
   - {seq: 3, filename: KR6q0541_003-J.yaml, hash: 'sha256:746dccc2d53803d1bdc5d824b560c96a9182aec79221a5fa3f04b2785ee32f5f'}
   - {seq: 4, filename: KR6q0541_004-J.yaml, hash: 'sha256:0e4f469f07b9509677ddc7f8b3d2016d1e818a4177808932f0de71f9e6c5e904'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0541_000-J.markers.yaml, hash: 'sha256:3b90278bb84f96b5cc3e5fcb68389e830aca1d97c9ba1f633f937acb159fe77c'}
+  - {seq: 0, role: markers, filename: assets/KR6q0541_000-J.markers.yaml, hash: 'sha256:70ec5edda51e574dd093e50776718cc7580853e90c2b7951ac0e5d5e12c78f6d'}
   - {seq: 1, role: markers, filename: assets/KR6q0541_001-J.markers.yaml, hash: 'sha256:9d85e356703fb471a7cb1fc002f601ef6c3e5b98142db510b74954faaeda1962'}
   - {seq: 2, role: markers, filename: assets/KR6q0541_002-J.markers.yaml, hash: 'sha256:ac62eb6a6f68c5a8b152532e723115b502687698f97072b86a674e11e9810b67'}
   - {seq: 3, role: markers, filename: assets/KR6q0541_003-J.markers.yaml, hash: 'sha256:a8f47e6ac446d0ff9b568588462d64d0ed2e487732e2097509a1fbbce7e49741'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0541_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0541_J_000-mulu-2
     span:
-    - front
+    - body
     - 300
     - 300
   label: 目次
@@ -551,4 +551,4 @@ table_of_contents:
   label: 塔銘
   type: mulu
   level: 1
-hash: sha256:3aff56f8b797f82d0241d88c3be75d94974ec518b2b760887376940febbde765
+hash: sha256:da03b30ebfd5de4a398a942fd3385e47139b6807990c78749b97e4f269f52f10
